@@ -1,0 +1,65 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+
+.header {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+}
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+.logo {
+    width: 100px; 
+    height: auto;
+    margin-right: 10px; 
+    
+}
+
+.hero {
+    text-align: center;
+    background: url('hero.jpg') no-repeat center center/cover;
+    color: rgb(14, 13, 13);
+    padding: 100px 20px;
+}
+
+
+.finish {
+    text-align: center;
+    margin-top: 30px;
+}
+
+button {
+    background: #0078d7;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+    button:hover {
+        background: #005a9e;
+    }
+
+
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}
